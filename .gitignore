@@ -1,0 +1,9 @@
+*.bin
+*.rbl
+*.db
+*.db-*
+*.token
+*.env
+Backup/
+*.pem
+*.key
